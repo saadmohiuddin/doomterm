@@ -2,6 +2,8 @@
 
 A Doom-style 2.5D first-person shooter written in zero-dependency C++17 (standard library + `zlib`) that runs directly in the terminal. It supports both **Ghostty / Kitty Graphics Protocol** and **ANSI Unicode block character** rendering, with live hot-switching between modes.
 
+> **Note:** This project was created with AI coding agents (Antigravity).
+
 ## Features
 
 - **Three Rendering Backends** (auto-detected on startup, switchable live with `V`):
